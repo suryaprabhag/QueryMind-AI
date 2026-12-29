@@ -1,0 +1,2 @@
+# Installs the application and test dependencies from pyproject.toml.
+-e .[dev]
